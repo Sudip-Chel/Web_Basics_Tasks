@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Event 2026 Registration</title>
+    <link rel="stylesheet" type="text/css" href="./style_form.css">
+</head>
+<body>
+
+    <header>
+        <h1>TECH EVENT 2026</h1>
+    </header>
+
+    <br><br>
+
+    <section class="card">
+        <div class="card-content">
+            
+            <h2 class="form-title">REGISTER NOW</h2>
+            <hr>
+            <p class="subtitle">Please fill in your details to reserve your spot.</p>
+            <br>
+
+            <form action="./submit-form" method="post">
+                
+                <table class="form-layout">
+                    
+                    <tr>
+                        <td class="label-col">FULL NAME:</td>
+                        <td>
+                            <input type="text" name="fullname" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">EMAIL ADDR:</td>
+                        <td>
+                            <input type="email" name="email" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col">CONTACT NO:</td>
+                        <td>
+                            <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2"><hr></td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col accent-yellow">SELECT EVENT:</td>
+                        <td>
+                            <select name="event" required>
+                                <option value="" disabled selected hidden>-- Choose Module --</option>
+                                <option value="roborace">Roborace</option>
+                                <option value="robowar">Robowar</option>
+                                <option value="lakshya">Lakshya (Bot)</option>
+                                <option value="sourceocode">Source-O-Code</option>
+                                <option value="codeblooded">CodeBlooded</option>
+                                <option value="overnite">Overnite Hackathon</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-col label-dim">GENDER:</td>
+                        <td class="radio-group">
+                            <input type="radio" name="gender" value="male" required> Male &nbsp;
+                            <input type="radio" name="gender" value="female"> Female &nbsp;
+                            <input type="radio" name="gender" value="other"> Other
+                        </td>
+                    </tr>
+
+                </table>
+
+                <br><br>
+
+                <div class="submit-container">
+                    <input type="submit" value="CONFIRM REGISTRATION">
+                    <br>
+                    <small>By clicking Confirm, you agree to T&C.</small>
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+
+</body>
+</html>

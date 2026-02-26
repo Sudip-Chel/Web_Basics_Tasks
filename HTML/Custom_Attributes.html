@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Attribute Styling</title>
+  <style>
+    [data-status="active"] {
+      background-color: lightgreen;
+      font-weight: bold;
+    }
+
+    [data-status="inactive"] {
+      background-color: lightcoral;
+      color: white;
+    }
+
+    [data-role="admin"] {
+      border: 2px solid red;
+    }
+  </style>
+</head>
+<body>
+  <h2 align="center">Custom Attribute</h2>
+
+  <table border="1" cellpadding="8" cellspacing="0" width="60%" align="center">
+    <tr>
+      <th>User</th>
+      <th>Status</th>
+      <th>Role</th>
+    </tr>
+
+    <tr>
+      <td data-role="admin">Sudip</td>
+      <td data-status="active">Active</td>
+      <td>Admin</td>
+    </tr>
+
+    <tr>
+      <td>User1</td>
+      <td data-status="inactive">Inactive</td>
+      <td>User</td>
+    </tr>
+
+    <tr>
+      <td>User2</td>
+      <td data-status="active">Active</td>
+      <td>User</td>
+    </tr>
+  </table>
+</body>
+</html>

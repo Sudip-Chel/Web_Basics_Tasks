@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body bgcolor="#121212" text="#e0e0e0" link="#00d4ff" vlink="#0088cc" alink="#ffcc00">
+
+    <font face="Segoe UI, Verdana, Helvetica, sans-serif">
+
+    <header>
+        <table width="100%" bgcolor="#000000" cellpadding="15">
+            <tr>
+                <td align="center">
+                    <h1><font color="#00d4ff" size="6">TECH Event 2026</font></h1>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <br><br>
+
+    <section>
+        <center>
+            <table width="600" border="0" cellpadding="1" cellspacing="0" bgcolor="#00d4ff">
+                <tr>
+                    <td>
+                        <table width="100%" border="0" cellpadding="40" cellspacing="0" bgcolor="#1e1e1e">
+                            <tr>
+                                <td>
+                                    <center>
+                                        <h2><font color="#ffffff"> REGISTER NOW</font></h2>
+                                        <hr width="50%" color="#333333" size="1">
+                                        <p><font color="#aaaaaa" size="2">Please fill in your details to reserve your spot.</font></p>
+                                        <br>
+                                    </center>
+
+                                    <form action="./submit-form" method="post">
+                                        
+                                        <table width="100%" border="0" cellspacing="15">
+                                            
+                                            <tr>
+                                                <td width="30%" align="right" valign="middle">
+                                                    <font color="#00d4ff"><b>FULL NAME:</b></font>
+                                                </td>
+                                                <td width="70%">
+                                                    <input type="text" name="fullname" size="35" required>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="right" valign="middle">
+                                                    <font color="#00d4ff"><b>EMAIL ADDR:</b></font>
+                                                </td>
+                                                <td>
+                                                    <input type="email" name="email" size="35" required>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="right" valign="middle">
+                                                    <font color="#00d4ff"><b>CONTACT NO:</b></font>
+                                                </td>
+                                                <td>
+                                                    <input type="tel" name="phone" pattern="[0-9]{10}" size="35" placeholder="10-digit number" required>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="2"><hr color="#333333" size="1"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="right" valign="middle">
+                                                    <font color="#ffcc00"><b>SELECT EVENT:</b></font>
+                                                </td>
+                                                <td>
+                                                    <select name="event" required>
+                                                        <option value="" disabled selected hidden>-- Choose Module --</option>
+                                                        <option value="roborace">Roborace</option>
+                                                        <option value="robowar">Robowar</option>
+                                                        <option value="lakshya">Lakshya (Bot)</option>
+                                                        <option value="sourceocode">Source-O-Code</option>
+                                                        <option value="codeblooded">CodeBlooded</option>
+                                                        <option value="overnite">Overnite Hackathon</option>
+                                                    </select>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="right" valign="top">
+                                                    <font color="#aaaaaa"><b>GENDER:</b></font>
+                                                </td>
+                                                <td>
+                                                    <font size="2" color="#ffffff">
+                                                        <input type="radio" name="gender" value="male" required> Male &nbsp;&nbsp;
+                                                        <input type="radio" name="gender" value="female"> Female &nbsp;&nbsp;
+                                                        <input type="radio" name="gender" value="other"> Other
+                                                    </font>
+                                                </td>
+                                            </tr>
+
+                                        </table>
+
+                                        <br><br>
+
+                                        <center>
+                                            <table border="0" cellpadding="2" cellspacing="0" bgcolor="#00d4ff">
+                                                <tr>
+                                                    <td>
+                                                        <input type="submit" value="CONFIRM REGISTRATION"> 
+                                                        </td>
+                                                </tr>
+                                            </table>
+                                            <br>
+                                            <font size="1" color="#555555">By clicking Confirm, you agree to T&C.</font>
+                                        </center>
+
+                                    </form>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </center>
+    </section>
+
+
+    </font>
+</body>
+</html>

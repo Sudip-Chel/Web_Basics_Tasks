@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration with File Upload</title>
+</head>
+<body bgcolor="#f0f8ff"> 
+        
+
+    <form action="submit_data.php" method="post" >
+        
+        <table align="center" cellpadding="10" border="1" bgcolor="white">
+            
+            <tr>
+                <td><b>Full Name:</b></td>
+                <td><input type="text" name="username" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Email:</b></td>
+                <td><input type="email" name="useremail" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Upload ID Proof:</b><br><small>(.jpg, .png, .pdf only)</small></td>
+                <td>
+                    <input type="file" name="userfile" accept="image/*, .pdf" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit Form">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>

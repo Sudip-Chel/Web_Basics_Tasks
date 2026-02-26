@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>State and City Selection</title>
+</head>
+<body bgcolor="#e6e6fa"> <center>
+        <h1>Location Preference</h1>
+        <p>Please select your nearest city from the dropdown below.</p>
+        <hr width="60%" color="gray">
+    </center>
+
+    <br><br>
+
+    <form action="submit_location.php" method="post">
+        
+        <center>
+            <label><b>Choose a City:</b></label>
+            <br><br>
+
+            <select name="city_preference" required>
+                
+                <option value="" disabled selected hidden>-- Select a Location --</option>
+
+                <optgroup label="West Bengal">
+                    <option value="kolkata">Kolkata</option>
+                    <option value="haldia">Haldia</option>
+                    <option value="darjeeling">Darjeeling</option>
+                    <option value="siliguri">Siliguri</option>
+                </optgroup>
+
+                <optgroup label="Odisha">
+                    <option value="bhubaneswar">Bhubaneswar</option>
+                    <option value="cuttack">Cuttack</option>
+                    <option value="puri">Puri</option>
+                    <option value="rourkela">Rourkela</option>
+                </optgroup>
+
+                <optgroup label="Andhra Pradesh">
+                    <option value="vizag">Visakhapatnam</option>
+                    <option value="vijayawada">Vijayawada</option>
+                    <option value="tirupati">Tirupati</option>
+                    <option value="guntur">Guntur</option>
+                </optgroup>
+
+            </select>
+
+            <br><br><br>
+
+            <input type="submit" value="Confirm Location">
+        
+        </center>
+
+    </form>
+
+</body>
+</html>
