@@ -1,3 +1,5 @@
 import { HostelService } from "./service/hostelService.js";
-let service = new HostelService();
-console.log(service.loadData());
+import { UI } from "./UI/ui.js";
+const hostelService = new HostelService();
+const ui = new UI(hostelService);
+ui.initialize();

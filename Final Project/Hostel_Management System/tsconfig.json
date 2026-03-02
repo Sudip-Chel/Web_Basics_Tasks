@@ -31,7 +31,10 @@
     // "noUnusedParameters": true,
     // "noFallthroughCasesInSwitch": true,
     // "noPropertyAccessFromIndexSignature": true,
-    "noEmitOnError": true,    
+    "noEmitOnError": true,
+    // "allowImportingTsExtensions": true,
+    // "noEmit": true,
+    
 
     // Recommended Options
     "strict": true,
